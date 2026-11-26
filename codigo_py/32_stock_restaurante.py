@@ -48,7 +48,14 @@ def cargar_stock():
     df = pd.read_csv(FICHERO_CSV, encoding="utf-8")
     print("[bold cyan]Primeros cinco registros del CSV:[/]")
     print(df.head(5).to_string(index=False))
+    # Devolvemos el DataFrame para poder usarlo si se desea
+    return df
 
+# Funcion que visulice todos los datos cargados en el CSV
+# la funcion recoge como parametro el DataFrame que devuelve la funcion cargar_stock
+def visualizar_stock(df):
+    print("[bold cyan]Todos los registros del CSV:[/]")
+    print(df.to_string(index=False))
 
 def main():
     stock = []
@@ -72,7 +79,8 @@ def main():
             elif opcion == "2":
                 guardar_stock(stock)
             elif opcion == "3":
-                cargar_stock()
+                df=cargar_stock()
+                visualizar_stock(df)
         except FileNotFoundError:
             print("[red]El CSV no existe. Guarda primero los datos con la opción 2.[/]")
         except (OSError, ValueError, pd.errors.ParserError) as error:
