@@ -4,7 +4,7 @@
 // Programa para convertir de Fahrenheit a Celsius
 int main() {
     // Declaracion de variables
-    float fahrenheit, celsius;
+    float fahrenheit,celsius;
     int min, max, paso; //min = 0ºF, max = 300ºF, paso = 20ºF
     // Inicializacion de variables
     min = 0;
