@@ -19,16 +19,9 @@ int main() {
         // Conversion de Fahrenheit a Celsius
         celsius = (fahrenheit - 32) / 1.8;
         // Impresion de la fila de la tabla
-        printf("%d\t\t%.2f\n", fahrenheit, celsius);
+        printf("%.0f\t\t%.2f\n", fahrenheit, celsius);
         // Incremento del valor de Fahrenheit
         min += paso;
     }
     return 0;
 }
-
-
-
-
-
-
-//C = (°F - 32) / 1,8
